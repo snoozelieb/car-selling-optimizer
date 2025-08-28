@@ -5,7 +5,6 @@ Enhanced Web App with Maintenance History
 import http.server
 import socketserver
 import json
-import urllib.parse
 from datetime import datetime
 import os
 import sys

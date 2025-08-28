@@ -8,13 +8,14 @@
 
 ## 🌟 Features
 
-### Web Application (webapp_v2.py)
+### Web Application
 - **Multi-step wizard interface** for easy data entry
 - **Historical maintenance tracking** - Split between wear & tear and major failures
 - **Visual analytics** with interactive charts
 - **Investment opportunity cost analysis**
 - **Replacement decision engine**
-- **No external dependencies** - Uses Python's built-in HTTP server
+- **Zero dependencies** - Uses only Python standard library
+- **Lightweight** - Single file web server
 
 ### Core Capabilities
 - ✅ Accurate depreciation calculations for SA market
@@ -28,30 +29,20 @@
 
 ### Prerequisites
 - Python 3.8 or higher
-- No additional packages required for basic web app
-- (Optional) Flask for advanced version
+- No external dependencies required (uses Python standard library only)
 
 ### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/car-selling-optimizer.git
+git clone https://github.com/snoozelieb/car-selling-optimizer.git
 cd car-selling-optimizer
 
-# Run the web application (no dependencies needed)
+# Run the web application (no installation needed)
 python3 webapp_v2.py
 
 # Open in browser
 # Navigate to: http://localhost:8000
-```
-
-### Alternative: Flask Version
-```bash
-# Install Flask (optional)
-pip install Flask python-dateutil
-
-# Run Flask app
-python3 app.py
 ```
 
 ## 📊 How It Works
@@ -157,18 +148,18 @@ car-selling-optimizer/
 ### Project Structure
 ```
 car-selling-optimizer/
-├── webapp_v2.py           # Standalone web app (recommended)
-├── app.py                 # Flask version
+├── webapp_v2.py           # Main web application
 ├── src/
 │   ├── models.py          # Data models & maintenance history
 │   ├── calculator.py      # Core optimization engine
 │   ├── market_data.py     # SA market-specific data
-│   └── investment_calculator.py  # Opportunity cost analysis
+│   ├── investment_calculator.py  # Opportunity cost analysis
+│   └── ui.py              # Command-line interface
 ├── data/
 │   └── depreciation_rates.json   # Market depreciation data
-├── static/                # Flask static files
-├── templates/             # Flask templates
-└── tests/                 # Test suite
+├── tests/
+│   └── test_example.py    # Example test cases
+└── run.py                 # CLI runner
 
 ## 💡 Example Use Cases
 
