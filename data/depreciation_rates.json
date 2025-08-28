@@ -1,0 +1,87 @@
+{
+  "standard_depreciation": {
+    "year_0": 0.10,
+    "year_1": 0.10,
+    "year_2": 0.15,
+    "year_3": 0.15,
+    "year_4": 0.10,
+    "year_5": 0.10,
+    "year_6_plus": 0.07
+  },
+  "brand_factors": {
+    "Toyota": 0.85,
+    "Volkswagen": 0.85,
+    "Ford": 0.90,
+    "Mazda": 0.95,
+    "Hyundai": 0.95,
+    "Nissan": 0.95,
+    "Honda": 0.90,
+    "Mercedes-Benz": 1.10,
+    "BMW": 1.10,
+    "Audi": 1.10,
+    "Renault": 1.15,
+    "Peugeot": 1.20,
+    "Other": 1.00
+  },
+  "model_premiums": {
+    "Toyota Hilux": 0.80,
+    "Toyota Fortuner": 0.82,
+    "Toyota Corolla": 0.85,
+    "VW Polo": 0.85,
+    "VW Polo Vivo": 0.85,
+    "VW Golf": 0.88,
+    "Ford Ranger": 0.82
+  },
+  "mileage_factors": {
+    "low": {
+      "threshold_km_per_year": 15000,
+      "factor": 0.95
+    },
+    "average": {
+      "threshold_km_per_year": 20000,
+      "factor": 1.00
+    },
+    "high": {
+      "threshold_km_per_year": 25000,
+      "factor": 1.10
+    },
+    "very_high": {
+      "threshold_km_per_year": 30000,
+      "factor": 1.20
+    }
+  },
+  "seasonal_factors": {
+    "January": 1.00,
+    "February": 0.98,
+    "March": 0.97,
+    "April": 0.97,
+    "May": 0.99,
+    "June": 1.00,
+    "July": 1.00,
+    "August": 1.01,
+    "September": 1.02,
+    "October": 1.05,
+    "November": 1.04,
+    "December": 1.05
+  },
+  "condition_factors": {
+    "excellent": 1.08,
+    "good": 1.00,
+    "fair": 0.90,
+    "poor": 0.75
+  },
+  "accident_history_factors": {
+    "none": 1.00,
+    "minor": 0.85,
+    "moderate": 0.70,
+    "major": 0.50
+  },
+  "ownership_costs": {
+    "insurance_monthly_base": 970,
+    "maintenance_monthly_new": 575,
+    "maintenance_monthly_3_years": 850,
+    "maintenance_monthly_5_years": 1250,
+    "fuel_price_per_litre": 23.00,
+    "average_consumption_km_per_litre": 12
+  }
+}
